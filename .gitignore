@@ -1,0 +1,39 @@
+# Build directories
+/build/
+/build-*/
+/out/
+
+# CMake / Ninja
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+.ninja_deps
+.ninja_log
+build.ninja
+
+# Compiled object files & libraries
+*.o
+*.obj
+*.lo
+*.slo
+*.a
+*.la
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.pdb
+
+# Tooling / IDE
+.cache/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
